@@ -1,8 +1,9 @@
 .footer-pose{
+    margin-top: auto;
     margin-bottom: 0;
 }
 .f-contain{
-   margin-bottom: 0px;
+   margin-bottom: 0;
    background-color: aliceblue;
    
 }
