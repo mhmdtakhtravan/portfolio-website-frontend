@@ -31,3 +31,17 @@
   padding-left: 25px;
   border-left: 2px solid var(--purple-light);
 }
+
+/* motto part */
+.motto{
+    padding-left: 35px;
+}
+
+/* left icons */
+.f-icon-left{
+    padding: 7px;
+    font-size: 24px;
+    color: var(--text-primary);
+    border: 2px solid var(--primary-purple);
+    border-radius: 50px;
+}
