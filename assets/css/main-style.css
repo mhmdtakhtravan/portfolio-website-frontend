@@ -120,6 +120,11 @@ b {
   font-family: "Inter-Bold", sans-serif;
   color: var(--text-primary);
 }
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
 .card {
   background-color: var(--bg-card);
   border: 1px solid var(--border-color);
@@ -130,7 +135,7 @@ p {
   line-height: 1.7;
 }
 a {
-  text-decoration: none;
+  text-decoration: none !important;
 }
 .bg-pr {
   background-color: var(--bg-primary);

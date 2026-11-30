@@ -5,6 +5,7 @@
 .f-contain {
   margin-bottom: 0;
   background-color: rgb(11, 81, 142);
+  min-height: 400px;
 }
 
 /* logo and Description */
@@ -33,15 +34,64 @@
 }
 
 /* motto part */
-.motto{
-    padding-left: 35px;
+.motto {
+  padding-left: 35px;
 }
 
 /* left icons */
-.f-icon-left{
-    padding: 7px;
-    font-size: 24px;
-    color: var(--text-primary);
-    border: 2px solid var(--primary-purple);
-    border-radius: 50px;
+.f-icon-left {
+  padding: 7px;
+  font-size: 24px;
+  color: var(--text-primary);
+  border: 2px solid var(--primary-purple);
+  border-radius: 50px;
+}
+
+/* titles */
+.f-title {
+  font-size: 20px;
+  position: relative;
+}
+.f-title::before {
+  content: "//";
+  color: var(--primary-purple);
+  font-size: 1.2em;
+  margin-right: 10px;
+}
+.f-title::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+
+  width: 50%;
+  height: 3px;
+
+  background: linear-gradient(
+    to left,
+    var(--purple-glow),
+    var(--primary-purple)
+  );
+}
+
+/* links part */
+.f-link-list {
+  margin-top: 20px;
+  margin-left: 0;
+}
+.f-link-list li a {
+  color: var(--text-secondary);
+  padding-left: 20px;
+  transition: 0.3s ease;
+}
+.f-link-list li i {
+  color: var(--purple-dark);
+  font-size: 16px;
+}
+.f-link-list li {
+  margin: 10px;
+}
+.f-link-list li:hover a {
+  color: var(--text-primary);
+  padding-left: 25px;
 }
