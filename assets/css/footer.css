@@ -95,3 +95,19 @@
   color: var(--text-primary);
   padding-left: 25px;
 }
+
+/* skills part */
+
+.f-icon-svg{
+    width: 24px;
+    height: 24px;
+    padding-right: 10px;
+}
+.f-skill-wrap{
+  margin-right:20px;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 50px;
+  width: fit-content;
+  padding: 10px;
+}
