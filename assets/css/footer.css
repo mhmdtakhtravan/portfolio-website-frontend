@@ -111,3 +111,15 @@
   width: fit-content;
   padding: 10px;
 }
+
+/* get intoch part */
+
+.f-icon-right{
+  width: fit-content;
+  font-size: 22px;
+  color: var(--primary-purple);
+}
+.f-intoch-title{
+  color: var(--text-secondary);
+  font-size: 14px;
+}
