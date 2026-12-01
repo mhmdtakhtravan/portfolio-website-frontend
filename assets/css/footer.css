@@ -5,7 +5,7 @@
 .f-contain {
   margin-bottom: 0;
   background-color: rgb(11, 81, 142);
-  min-height: 400px;
+  min-height: 600px;
 }
 
 /* logo and Description */
@@ -98,13 +98,13 @@
 
 /* skills part */
 
-.f-icon-svg{
-    width: 24px;
-    height: 24px;
-    padding-right: 10px;
+.f-icon-svg {
+  width: 24px;
+  height: 24px;
+  padding-right: 10px;
 }
-.f-skill-wrap{
-  margin-right:20px;
+.f-skill-wrap {
+  margin-right: 20px;
   background-color: var(--bg-secondary);
   border: 1px solid var(--border-color);
   border-radius: 50px;
@@ -114,12 +114,33 @@
 
 /* get intoch part */
 
-.f-icon-right{
+.f-icon-right {
   width: fit-content;
   font-size: 22px;
   color: var(--primary-purple);
 }
-.f-intoch-title{
+.f-intoch-title {
   color: var(--text-secondary);
   font-size: 14px;
+}
+
+/* final part */
+.f-final {
+  height: 100px;
+  position: relative;
+}
+.f-final-txt {
+  width: fit-content;
+}
+.f-final::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+
+  width: 75%;
+  height: 1px;
+
+  background-color: var(--text-primary);
+  transform: translate(-50%, -50%);
 }
