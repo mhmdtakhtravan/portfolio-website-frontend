@@ -58,6 +58,13 @@
   /* Border */
   --border-color: #26334d;
   --border-color-sec: #bcddff;
+
+  /* footer colors */
+  --footer-bg: #07091b;
+
+  --footer-glow: rgba(118, 84, 246, 0.5);
+
+  --footer-line: rgba(118, 84, 246, 0.35);
 }
 :root[data-theme="light"] {
   /* Background Colors */
@@ -90,6 +97,13 @@
   /* Border */
   --border-color: #a3a3a3;
   --border-color-sec: #86b1dd;
+
+  /* footer colors */
+  --footer-bg: #f5f6ff;
+
+  --footer-glow: rgba(118, 84, 246, 0.5);
+
+  --footer-line: rgba(118, 84, 246, 0.3);
 }
 
 /* Common Styles */
