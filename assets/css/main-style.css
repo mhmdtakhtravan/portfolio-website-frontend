@@ -36,7 +36,7 @@
   /* glass colors  */
   --glass-radial-top: rgba(210, 220, 255, 0.35);
   --glass-radial-buttem: rgba(180, 210, 255, 0.3);
-  --glass-gradient-one: rgba(255, 255, 255, 0.12);
+  --glass-gradient-one: rgba(99, 59, 247, 0.25);
   --glass-gradient-two: rgba(20, 20, 80, 0.25);
   --glass-border: rgba(230, 235, 255, 0.65);
   --glass-shadow-one: rgba(255, 255, 255, 0.12);
@@ -75,7 +75,7 @@
   /* glass colors  */
   --glass-radial-top: rgba(210, 220, 255, 0.35);
   --glass-radial-buttem: rgba(180, 210, 255, 0.3);
-  --glass-gradient-one: rgba(255, 255, 255, 0.12);
+  --glass-gradient-one:  rgba(113, 85, 218, 0.25);
   --glass-gradient-two: rgba(20, 20, 80, 0.25);
   --glass-border: rgba(230, 235, 255, 0.65);
   --glass-shadow-one: rgba(255, 255, 255, 0.12);
