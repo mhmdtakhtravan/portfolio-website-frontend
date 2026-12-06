@@ -46,21 +46,31 @@
     <!-- main content -->
 
     <!-- banner -->
-     <div class="container-fluid banner-box">
-      <img src="./assets/images/profile/banner-bg-upscaled.jpg" class="banner-back" alt="">
-      <img src="./assets/images/profile/sara-banner.png" class="banner-img" alt="">
-      <span>Sara</span>
-      <span>Azimi</span>
-      <span>FrontEnd Developer & Camputer Engineer</span>
-      <p>I build modern , responsive and user-friendly web experiences.</p>
-      <button>download cv</button>
-     </div>
+    <div class="row container-fluid banner-box">
+      <div class="col-6">
+        <span>Sara</span>
+        <span>Azimi</span>
+        <span>FrontEnd Developer & Camputer Engineer</span>
+        <p>I build modern , responsive and user-friendly web experiences.</p>
+        <button>download cv</button>
+      </div>
 
+      <div class="col-6 banner-img-contain">
+        <img
+          src="./assets/images/profile/sara-banner.png"
+          class="banner-img"
+          alt=""
+        />
+      </div>
+    </div>
 
     <!-- footer component -->
-     <div id="footer" class="d-flex justify-content-center align-items-center footer-pose"></div>
+    <div
+      id="footer"
+      class="d-flex justify-content-center align-items-center footer-pose"
+    ></div>
 
-     <!-- scripts -->
+    <!-- scripts -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
     <script src="assets/js/main.js" defer></script>
   </body>
