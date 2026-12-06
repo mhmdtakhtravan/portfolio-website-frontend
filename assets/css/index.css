@@ -1,38 +1,55 @@
-/* banner part */
-.banner-box {
-  height: 400px;
-  background-image: url("../images/profile/banner-bg-upscaled.jpg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+.hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
 }
-.banner-img-contain {
-  position: relative;
+
+.hero__background {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background-image: url("../images/profile/banner-bg-upscaled.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
-.banner-img {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  bottom: 0;
-  right: 0;
+
+.hero__text {
+    position: relative;
+    z-index: 2;
 }
-.banner-back {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  top: 0;
-  right: 0;
-  z-index: -1;
+
+.hero__image {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.hero__image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
 }
 
 /* Mobile */
 @media (max-width: 767.98px) {
-}
+    .hero {
+        min-height: fit-content;
+    }
 
-/* Laptop */
-@media (min-width: 768px) and (max-width: 1199.98px) {
-}
+    .hero__text {
+        text-align: center;
+        padding-top: 40px;
+    }
 
-/* Desktop */
-@media (min-width: 1200px) {
+    .hero__image {
+        width: 100%;
+    }
+
+    .hero__image img {
+        width: min(85%, 350px);
+    }
 }
