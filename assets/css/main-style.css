@@ -157,6 +157,12 @@ a {
 .bg-sec {
   background-color: var(--bg-secondary);
 }
+.main-contain{
+  margin-top: 50px;
+  margin-bottom: 50px;
+  max-width: 1200px;
+  padding: 10px;
+}
 .btn-main {
   text-align: center;
   color: var(--text-primary);
