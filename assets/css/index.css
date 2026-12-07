@@ -64,8 +64,12 @@
 .hero__text p {
   font-size: 20px;
 }
+/* index inner containers */
+.index-inner{
+  min-height: 400px;
+}
 
-/* index titels and links */
+/* index titels*/
 .in-title {
   color: var(--purple-dark);
   position: relative;
@@ -86,6 +90,14 @@
   );
   border-radius: 5px;
 }
+/* index subtitles */
+.index-sub-title{
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 26px;
+}
+
+/* index links */
 .in-link {
   position: relative;
   display: inline-block;
@@ -117,3 +129,4 @@
 .in-link:hover::before {
   transform: scaleX(1);
 }
+
