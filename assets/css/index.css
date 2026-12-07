@@ -60,11 +60,60 @@
 .hero__text h2,
 .hero__text p {
   color: #ffff !important;
-  /* background: linear-gradient(to left, #6725eb, transparent); */
-
-  /* background-color: rgba(198, 165, 255, 0.338); */
-  /* box-shadow: 0 10px 10px 10px rgba(111, 88, 255, 0.492); */
 }
-.hero__text p{
-    font-size: 20px;
+.hero__text p {
+  font-size: 20px;
+}
+
+/* index titels and links */
+.in-title {
+  color: var(--purple-dark);
+  position: relative;
+}
+.in-title::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: -40px;
+  transform: translateY(-50%);
+
+  width: 30px;
+  height: 3px;
+  background: linear-gradient(
+    to left,
+    var(--primary-purple),
+    var(--purple-glow)
+  );
+  border-radius: 5px;
+}
+.in-link {
+  position: relative;
+  display: inline-block;
+  isolation: isolate;
+  overflow: hidden;
+  width: fit-content;
+  color: var(--color-secondary);
+  text-align: center;
+  padding: 10px 15px 10px 15px;
+  border: 1px solid var(--purple-light);
+  border-radius: 50px;
+  transition: color 0.4s ease,padding 0.4s ease;
+}
+.in-link::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--purple-light);
+  border-radius: 50px;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+  z-index: -1;
+}
+.in-link:hover {
+  color: #ffff;
+  padding: 10px 30px 10px 30px;
+}
+.in-link:hover::before {
+  transform: scaleX(1);
 }
