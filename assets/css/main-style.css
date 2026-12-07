@@ -31,7 +31,7 @@
   /* Background Colors */
   --bg-primary: #080d1b;
   --bg-secondary: #111a30;
-  --bg-card: #16213a;
+  
 
   /* glass colors  */
   --glass-radial-top: rgba(210, 220, 255, 0.35);
@@ -58,6 +58,7 @@
   /* Border */
   --border-color: #26334d;
   --border-color-sec: #bcddff;
+  --border-card: #a34ff1;
 
   /* footer colors */
   --footer-bg: #07091b;
@@ -70,7 +71,7 @@
   /* Background Colors */
   --bg-primary: #ffffff;
   --bg-secondary: #dfdfdf;
-  --bg-card: #2fd4f5;
+  
 
   /* glass colors  */
   --glass-radial-top: rgba(210, 220, 255, 0.35);
@@ -97,6 +98,7 @@
   /* Border */
   --border-color: #a3a3a3;
   --border-color-sec: #86b1dd;
+  --border-card: #574cf1;
 
   /* footer colors */
   --footer-bg: #f5f6ff;
