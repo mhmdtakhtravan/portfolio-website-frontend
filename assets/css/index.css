@@ -176,3 +176,17 @@
   );
   border-radius: 5px;
 }
+/* index right images */
+.index-image-right{
+  border-top-right-radius: 10%;
+  border-bottom-right-radius: 10%;
+  background-image: url("../images/profile/laptop-work.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  mask-image: linear-gradient(
+        to right,
+        transparent,
+        black 100%
+    );
+}
