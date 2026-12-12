@@ -177,16 +177,52 @@
   border-radius: 5px;
 }
 /* index right images */
-.index-image-right{
+.index-image-right {
   border-top-right-radius: 10%;
   border-bottom-right-radius: 10%;
   background-image: url("../images/profile/laptop-work.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  mask-image: linear-gradient(
-        to right,
-        transparent,
-        black 100%
-    );
+  mask-image: linear-gradient(to right, transparent, black 100%);
+}
+
+/* my skills part*/
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+.skill-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid color-mix(in srgb, var(--border-card) 10%, transparent);
+  border-radius: 10%;
+  background-color: var(--bg-secondary);
+}
+.skill-card img {
+  width: 50%;
+  height: 50%;
+}
+@media (max-width: 991.98px) {
+  .skills-info {
+    margin-bottom: 25px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .skills-grid:not(.show-all) .skill-card:nth-child(n + 5) {
+    display: none;
+  }
+}
+@media (min-width: 576px) {
+  .show-more-btn {
+    display: none;
+  }
 }
